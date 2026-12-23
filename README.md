@@ -4,7 +4,13 @@ An OpenClaw skill for one small, common problem: a push-in cover plug is missing
 
 You show the agent the hole. It asks one question ("About how wide is the hole, in mm?"), checks a stock list first, and either names a part to buy or writes a custom plug model (`plug.scad`) you can print. Either way, it writes a fit record (`fit.json`). Anyone can rebuild the same plug from that record alone, without the photo and without another design conversation.
 
-Entry for the DEV OpenClaw Challenge, team "Meet me in the Jar".
+Entry for the DEV OpenClaw Challenge: Round 2 (track: A Clawmas Miracle), team "Meet me in the Jar".
+
+## Demo
+
+Video (60 s, screen only, no audio): [`demo/show-me-the-hole.mp4`](demo/show-me-the-hole.mp4)
+
+![Owner A and Owner B plugs, rendered from the same fit record](demo/endcard.png)
 
 ## Try it
 
