@@ -41,3 +41,7 @@ If OpenSCAD is installed, the tool also renders `plug.stl`; otherwise the record
 - `plug.scad`: parametric plug, hole diameter `d` is the only input
 - `stock.json`: stock parts checked before printing
 - `test_fit.py`: tests
+
+## License
+
+MIT. See [LICENSE](LICENSE).
