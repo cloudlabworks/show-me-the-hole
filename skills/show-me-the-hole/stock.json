@@ -1,0 +1,14 @@
+{
+  "source": "Public product listings, each read on the date in its \"read\" field.",
+  "note": "Real listings only. No prices in this file or in replies.",
+  "parts": [
+    {
+      "id": "B0DP2Y3VMF",
+      "name": "White plastic hole plugs, 20-pack",
+      "cap_mm": 8.0,
+      "stem_mm": 4.0,
+      "listing": "https://www.amazon.com/dp/B0DP2Y3VMF",
+      "read": "2026-12-22"
+    }
+  ]
+}
